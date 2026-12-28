@@ -19,7 +19,7 @@ keywords = [
   "qualification",
   "testing",
 ]
-dependencies = ["PyYAML>=6.0.4"]
+dependencies = ["PyYAML>=6.0.5"]
 
 [project.optional-dependencies]
 dev = ["pytest>=9.2.0", "ruff>=0.17.6"]
